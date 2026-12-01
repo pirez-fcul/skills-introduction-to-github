@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # 🎉 Congratulations pirez-fcul! 🎉
 
@@ -29,7 +29,7 @@
 
 *There's no better way to learn than building things!* 🚀
 
-</div>
+
 
 ---
 
